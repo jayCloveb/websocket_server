@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "configurePresets": [
+    {
+      "name": "pcie_handler",
+      "inherits": "vcpkg-base",
+      "environment": {
+        "VCPKG_ROOT": "D:/vcpkg"
+      },
+      "cacheVariables": {
+        "CMAKE_TOOLCHAIN_FILE": {
+          "type": "FILEPATH",
+          "value": "D:/vcpkg/scripts/buildsystems/vcpkg.cmake"
+        }
+      }
+    }
+  ]
+}
